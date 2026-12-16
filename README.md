@@ -33,5 +33,5 @@ Alcance
 El foco actual es el backend: API y workers asíncronos, diseñados con criterios de producción. El frontend (apps/web) está reservado para una fase futura.
 Autor
 
-Mauricio Vélez Rengifo · Ingeniero de Datos Senior · Disponible para trabajo remoto
+Mauricio Vélez Rengifo · Ingeniero de Datos Senior
 
