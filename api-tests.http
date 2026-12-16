@@ -1,0 +1,11 @@
+### 1. Probar Healthcheck
+GET http://127.0.0.1:3000/health
+
+### 2. Crear un Tenant (Fase 1)
+POST http://127.0.0.1:3000/api/v1/tenants
+Content-Type: application/json
+
+{
+  "name": "Empresa Prueba SAC",
+  "domain": "prueba.com"
+}
